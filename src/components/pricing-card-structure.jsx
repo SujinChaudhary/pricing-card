@@ -8,7 +8,7 @@ export default function PricingCards({
 }) {
   return (
     <div className="min-h-screen w-full bg-slate-950 text-slate-200 py-14 px-6">
-      <div className="max-w-4xl mx-auto">
+      <div className="max-w-5xl mx-auto">
         {/* Cards */}
         <div
           className="grid gap-4 items-start"

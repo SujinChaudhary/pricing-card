@@ -29,7 +29,7 @@ export const DEFAULT_PLANS = [
   {
     name: "Enterprise",
     tagline: "For large organizations",
-    price: 2999,
+    price: 2499,
     features: [
       "Unlimited everything",
       "Dedicated support",
